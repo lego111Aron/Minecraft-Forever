@@ -10,12 +10,12 @@ hash = "b1dfa47034b1f2e0b437f6fd363ccec2a4aa88eee0a49cd5574abff9a73c08b9"
 
 [[files]]
 file = "mods/c2me.pw.toml"
-hash = "074a93c9f755c78601d7d0f3e2e4ff8a2a55b63d8b8cab93d0b222f672c98a7c"
+hash = "5bea589bfdce378725e5a6cb1edbd5117aa8455b26f6c4ae2ff594ce6a229c36"
 metafile = true
 
 [[files]]
 file = "mods/chunky.pw.toml"
-hash = "0a8d84def18d0ee911803310198aacac502a3de374415a21bed03b76dab0b7c0"
+hash = "e0e10bde76a7c844a2516fc16dc6f145a025df69d226586a2a7c27b3838871d2"
 metafile = true
 
 [[files]]
@@ -29,21 +29,36 @@ hash = "9f1cfb0d2d376e3ca50808fff3fd73821a6d6285caab12fefd2706bbd4b5229b"
 metafile = true
 
 [[files]]
+file = "mods/forgifiedfabricapi.pw.toml"
+hash = "28b6a0c57c85e05b27cc30b360ba039e826612b42927b6a24b7cf1c1abecfa3e"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
-hash = "edc22272360d405e937d3c94cb757bc5b911fe81c18e256f4990f848ab3107d8"
+hash = "b83a6c78cd2d362c2c5455432521bc1a5f73453805e33a6cdcb46c511d67d0ec"
+metafile = true
+
+[[files]]
+file = "mods/irsi.pw.toml"
+hash = "54068a818010a66d3ef425c272dd9dbe153cb39d38b03f3fde5ee5129edb919f"
 metafile = true
 
 [[files]]
 file = "mods/nochatreports.pw.toml"
-hash = "55053248848ce4f2e527612510468a24db5e5855da57ad6fb72f8f588581fb6a"
+hash = "6c949b220f74a3c5fd3917ed11881f182d8c56cc7574ed50a882bff30baeee8e"
+metafile = true
+
+[[files]]
+file = "mods/sinytraconnector.pw.toml"
+hash = "eb1f9c3c2a9e5a50877ac75f9d6738656f0a3a7e818bd9bf6bf332a095c6c2cf"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "c3d8a7c1cb62454df22a0e8dc03aff0e7bff877485619dfe82bb07127e4fd438"
+hash = "851edef301aca80ab85037a13879aa129e22cd250e3308fb4f3f73d66383e6b3"
 metafile = true
 
 [[files]]
 file = "mods/voxy.pw.toml"
-hash = "ba5894af68aa7d14449682aaaab91ed91cf756ac0fc6f42f61e468f55b44aa5a"
+hash = "b0726a281a5da12cd75c4457ef66524a4b6c3f51af34431a6ec0bd204a97fddb"
 metafile = true

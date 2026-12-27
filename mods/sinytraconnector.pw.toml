@@ -1,0 +1,8 @@
+name = "SinytraConnector"
+filename = "connector-2.0.0-beta.14+1.21.1-full.jar"
+side = "both"
+
+[download]
+url = "http://192.168.88.198:8085/connector-2.0.0-beta.14+1.21.1-full.jar"
+hash-format = "sha256"
+hash = "a79817f1076e2e6499b0ab09c4e8c032d04b071341b66d036c3d96112804e51b"

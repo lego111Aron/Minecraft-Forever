@@ -3,6 +3,6 @@ filename = "sodium-neoforge-0.6.13+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "http://192.168.88.198:/sodium-neoforge-0.6.13+mc1.21.1.jar"
+url = "http://192.168.88.198:8085/sodium-neoforge-0.6.13+mc1.21.1.jar"
 hash-format = "sha256"
-hash = "4cb20023b11be56368c3295e6743f5d5f49fc0eb4314bc0f3af3fd18847c7431"
+hash = "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403"
