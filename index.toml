@@ -19,16 +19,6 @@ hash = "e0e10bde76a7c844a2516fc16dc6f145a025df69d226586a2a7c27b3838871d2"
 metafile = true
 
 [[files]]
-file = "mods/connector.pw.toml"
-hash = "b57f38d2ba1c0c3df3494bc8f4110e35288d8dafb8860a4e53995a2c10503c05"
-metafile = true
-
-[[files]]
-file = "mods/forgified-fabric.pw.toml"
-hash = "9f1cfb0d2d376e3ca50808fff3fd73821a6d6285caab12fefd2706bbd4b5229b"
-metafile = true
-
-[[files]]
 file = "mods/forgifiedfabricapi.pw.toml"
 hash = "28b6a0c57c85e05b27cc30b360ba039e826612b42927b6a24b7cf1c1abecfa3e"
 metafile = true
@@ -36,11 +26,6 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "b83a6c78cd2d362c2c5455432521bc1a5f73453805e33a6cdcb46c511d67d0ec"
-metafile = true
-
-[[files]]
-file = "mods/irsi.pw.toml"
-hash = "54068a818010a66d3ef425c272dd9dbe153cb39d38b03f3fde5ee5129edb919f"
 metafile = true
 
 [[files]]
@@ -62,3 +47,7 @@ metafile = true
 file = "mods/voxy.pw.toml"
 hash = "b0726a281a5da12cd75c4457ef66524a4b6c3f51af34431a6ec0bd204a97fddb"
 metafile = true
+
+[[files]]
+file = "start-modpool.sh"
+hash = "4525f414b625795a14c0c162e06f67c0d6c46096d61b483bf0e6485829a24451"
