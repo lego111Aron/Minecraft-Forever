@@ -1,0 +1,8 @@
+name = "Voxy"
+filename = "voxy-0.2.14-alpha.jar"
+side = "both"
+
+[download]
+url = "http://192.168.88.198:/voxy-0.2.14-alpha.jar"
+hash-format = "sha256"
+hash = "4cb20023b11be56368c3295e6743f5d5f49fc0eb4314bc0f3af3fd18847c7431"

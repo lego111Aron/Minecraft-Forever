@@ -1,0 +1,13 @@
+name = "Minecraft-Forever"
+author = "lego111Aron"
+version = "0.3.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8ad5f3420107e16396518e9dda59cf318e0e1ce3a8729b37e23a645e7aed15c8"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

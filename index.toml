@@ -1,0 +1,49 @@
+hash-format = "sha256"
+
+[[files]]
+file = "LICENSE"
+hash = "fc20ac45cb06970a75900fade50c05166ec6e00dafeede0249ba884009b0871b"
+
+[[files]]
+file = "README.md"
+hash = "b1dfa47034b1f2e0b437f6fd363ccec2a4aa88eee0a49cd5574abff9a73c08b9"
+
+[[files]]
+file = "mods/c2me.pw.toml"
+hash = "074a93c9f755c78601d7d0f3e2e4ff8a2a55b63d8b8cab93d0b222f672c98a7c"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "0a8d84def18d0ee911803310198aacac502a3de374415a21bed03b76dab0b7c0"
+metafile = true
+
+[[files]]
+file = "mods/connector.pw.toml"
+hash = "b57f38d2ba1c0c3df3494bc8f4110e35288d8dafb8860a4e53995a2c10503c05"
+metafile = true
+
+[[files]]
+file = "mods/forgified-fabric.pw.toml"
+hash = "9f1cfb0d2d376e3ca50808fff3fd73821a6d6285caab12fefd2706bbd4b5229b"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "edc22272360d405e937d3c94cb757bc5b911fe81c18e256f4990f848ab3107d8"
+metafile = true
+
+[[files]]
+file = "mods/nochatreports.pw.toml"
+hash = "55053248848ce4f2e527612510468a24db5e5855da57ad6fb72f8f588581fb6a"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "c3d8a7c1cb62454df22a0e8dc03aff0e7bff877485619dfe82bb07127e4fd438"
+metafile = true
+
+[[files]]
+file = "mods/voxy.pw.toml"
+hash = "ba5894af68aa7d14449682aaaab91ed91cf756ac0fc6f42f61e468f55b44aa5a"
+metafile = true
