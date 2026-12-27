@@ -1,8 +1,0 @@
-name = "Connector"
-filename = "connector-2.0.0-beta.14+1.21.1-full.jar"
-side = "both"
-
-[download]
-url = "http://192.168.88.198:/connector-2.0.0-beta.14+1.21.1-full.jar"
-hash-format = "sha256"
-hash = "4cb20023b11be56368c3295e6743f5d5f49fc0eb4314bc0f3af3fd18847c7431"
