@@ -1,0 +1,9 @@
+hash-format = "sha256"
+
+[[files]]
+file = "LICENSE"
+hash = "fc20ac45cb06970a75900fade50c05166ec6e00dafeede0249ba884009b0871b"
+
+[[files]]
+file = "README.md"
+hash = "b1dfa47034b1f2e0b437f6fd363ccec2a4aa88eee0a49cd5574abff9a73c08b9"
