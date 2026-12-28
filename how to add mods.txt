@@ -1,0 +1,25 @@
+Modok módosítása (Munkalaptop):
+
+Új mod hozzáadása a NAS-ról (Modpool):
+
+Bash
+packwiz url add create http://100.120.100.6:8085/create-neoforge-1.21.1.jar
+Mod törlése: egyszerűen töröld ki a megfelelő .pw.toml fájlt a mods/ mappából.
+
+Mod frissítése: másold be az új .jar-t a Modpool-ba, majd töröld a régi .pw.toml-t és add hozzá az újat a packwiz url add paranccsal.
+
+Index frissítése:
+
+Bash
+packwiz refresh
+Feltöltés GitHubra:
+
+Bash
+git add .
+git commit -m "Modok frissitese"
+git push
+Játék indítása (Gaming gép):
+
+Ellenőrizd, hogy a TrueNAS-on fut-e a modpool-http app.
+
+Nyomj a Launch gombra a Prism Launcherben. A packwiz-installer indulás előtt automatikusan összeveti a példányodat a GitHubbal: letölti az új modokat a NAS-ról, törli a kivetteket, és frissíti a konfigokat.

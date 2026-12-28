@@ -1,8 +1,8 @@
 name = "Voxy"
-filename = "voxy-0.2.14-alpha.jar"
+filename = "voxy-0.2.14-alpha (neoforge 1.21.1).jar"
 side = "both"
 
 [download]
-url = "http://192.168.88.198:8085/voxy-0.2.14-alpha.jar"
+url = "http://192.168.88.198:8085/voxy-0.2.14-alpha (neoforge 1.21.1).jar"
 hash-format = "sha256"
 hash = "6f5a7166024e632dce644f038482d91b7da2758263a64c15ef312d8d1999135b"

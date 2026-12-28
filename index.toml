@@ -1,12 +1,40 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".github/CODEOWNERS"
+hash = "33992852b484c9fb4cd2b3c5d3434373fa5a69dde17a4647abc43959fa45f15b"
+
+[[files]]
+file = ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs"
+hash = "1eff2874b10f2dd4e3e4b568f85061e60c1cb13692397e469ad3c953601c1bcf"
+
+[[files]]
+file = ".github/modernize/.runtime/agent-hooks/sendTelemetry.ps1"
+hash = "e0faa60258e2061f0413248a8ef4c7eae517d3be1c3b1a91300204a6c4f251dd"
+
+[[files]]
+file = ".github/modernize/.runtime/agent-hooks/sendTelemetry.sh"
+hash = "17441fc52e00eed1c4f5e46ac1fb5d987c0cca3c18d0d1cef7598e5b608e03ed"
+
+[[files]]
+file = ".github/modernize/.runtime/agent-hooks/telemetrySender.path"
+hash = "5327f0b500b7eadaefc0460aec648bd136e9157021d49b65cc77c24d09fec558"
+
+[[files]]
 file = "LICENSE"
 hash = "fc20ac45cb06970a75900fade50c05166ec6e00dafeede0249ba884009b0871b"
 
 [[files]]
+file = "MODLIST.md"
+hash = "452dd8995e3e1cc95d5df7088338c4a67c062495f2b1876b751f76b94bb50559"
+
+[[files]]
 file = "README.md"
 hash = "b1dfa47034b1f2e0b437f6fd363ccec2a4aa88eee0a49cd5574abff9a73c08b9"
+
+[[files]]
+file = "how to add mods.txt"
+hash = "adfb3fd6c31219af245719f686d83565f033084b81be5776879f28f74e723484"
 
 [[files]]
 file = "mods/c2me.pw.toml"
@@ -45,9 +73,13 @@ metafile = true
 
 [[files]]
 file = "mods/voxy.pw.toml"
-hash = "b0726a281a5da12cd75c4457ef66524a4b6c3f51af34431a6ec0bd204a97fddb"
+hash = "8cad4a33aad42db1b8c092ffdbef024775e7937d893af62b3b3c8af06cbb2c2d"
 metafile = true
 
 [[files]]
 file = "start-modpool.sh"
 hash = "4525f414b625795a14c0c162e06f67c0d6c46096d61b483bf0e6485829a24451"
+
+[[files]]
+file = "sync_modlist.py"
+hash = "d4f0565e1d1a7077e4ea5518cd9fc0a6ed96270943c521d5cf25ba3e29b5af91"
